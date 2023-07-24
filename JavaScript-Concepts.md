@@ -33,5 +33,6 @@ let personObject = {
 let {name, age, height, gender} = personObject   
 console.log(name, age, height, gender);
 
+//You can also assign each of the destructured keys to new variables
 let {name: personName, age: personAge, height: personHeight, gender: personGender} = personObject;
 console.log(personName, personAge, personHeight, personGender);```
