@@ -48,3 +48,5 @@ function myName(Musab, Habeeb) {
 let display = `This displays my name ${myName()}`
 ```
 
+## Objects in JavaScript
+
