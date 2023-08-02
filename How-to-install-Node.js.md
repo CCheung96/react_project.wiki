@@ -4,11 +4,11 @@
 
 <img width="263" alt="image" src="https://github.com/CCheung96/react_project/assets/61822797/c3539b05-80f9-4730-acf8-6f85535bb7b7">
 
-# Install desired version of Nodejs
+# Install desired version of Node.js
 ```
 nvm install alias
 nvm install version
 ```
 
-# Set Nodejs version
+# Set Node.js version
 ```nvm use [alias/version]```
